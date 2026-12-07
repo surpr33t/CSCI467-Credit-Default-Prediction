@@ -1,0 +1,9 @@
+Model,Reference,Metric,Difference,CI Lower,CI Upper,Interpretation
+Baseline LightGBM,Logistic Regression,Average Precision,0.021482500902707397,0.014641916486400154,0.028802496275750065,Positive difference
+Bureau Enhanced,Baseline LightGBM,Average Precision,0.011564809064232684,0.006078668218931892,0.017383479887492313,Positive difference
+Calibrated Final,Baseline LightGBM,Average Precision,0.009464558011531288,0.0034766640619722086,0.01527459412842609,Positive difference
+Calibrated Final,Bureau Enhanced,Average Precision,-0.0021002510527013962,-0.006018450201883209,0.0016612739665942088,CI includes zero
+Baseline LightGBM,Logistic Regression,ROC-AUC,0.011427952843557243,0.007782177208030242,0.015095992796447457,Positive difference
+Bureau Enhanced,Baseline LightGBM,ROC-AUC,0.009445859030554615,0.006590908038877602,0.012212804468013684,Positive difference
+Calibrated Final,Baseline LightGBM,ROC-AUC,0.0080988027694876,0.005095110934238503,0.011085071000759226,Positive difference
+Calibrated Final,Bureau Enhanced,ROC-AUC,-0.0013470562610670145,-0.003169830519538927,0.0005464466509202736,CI includes zero

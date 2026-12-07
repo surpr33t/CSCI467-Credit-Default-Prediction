@@ -1,0 +1,18 @@
+.venv/
+venv/
+data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.env
+
+# Applicant-level analysis outputs
+results/final_error_sample.csv
+results/local_shap_explanations.csv
+results/revisited_midterm_errors.csv
+results/error_probability_direction.csv
+
+# Reproduced notebooks
+*_Reproduced.ipynb

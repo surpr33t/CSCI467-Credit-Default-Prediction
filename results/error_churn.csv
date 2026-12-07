@@ -1,0 +1,5 @@
+Outcome,Count,Percentage
+Correct in both models,38064,82.51999913282893
+Original errors corrected,1230,2.666551043857177
+New errors introduced,1083,2.347865675201075
+Incorrect in both models,5750,12.46558414811282
